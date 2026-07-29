@@ -1,0 +1,29 @@
+services:
+mongodb:
+image:
+container_name: "mongodb_label"
+ports:
+- "27017:27017"
+
+env files:
+- "./env"
+# environment:
+
+
+volumes:
+- mongo_db:/data/db
+- mongo_config:/data/config
+
+
+restart: unless-stop
+
+volume:
+mongo_db:
+mongo_config:
+
+
+
+
+
+
+
